@@ -1,0 +1,74 @@
+* { 
+    margin: 0;
+    padding: 0; 
+    font-family: "Kumbh Sans", sans-serif;
+}
+body { 
+    min-height: 100vh;
+    width:100vw; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    background-color: hsl(185, 75%, 39%);
+}
+.card { 
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 20px;
+    width: 350px; 
+    overflow: hidden;
+}
+.head { 
+    display: block;
+    width: 100%; 
+    border-radius: 20px 20px 0 0; 
+    padding-bottom: -10px;
+}
+.body { 
+    position: relative; 
+    padding: 50px 30px;
+}
+.body img { 
+    position: absolute; 
+    top: -53px;
+    transition: 52%;
+    border-radius: 50%;
+    left: 37%;
+    border: 4px solid hsl(227, 10%, 46%);
+    object-fit: cover;
+}
+.body h1 { 
+    font-size: 18px;
+    font-weight: 600;
+    margin: 20px 0 10px 0;
+}
+ p, span{ 
+    color: hsl(229, 5%, 47%);
+    font-weight: 500;
+}
+.footer  { 
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    padding: 25px 0 30px 0;
+    justify-content: space-evenly;
+    border-top: 2px solid  rgba(0, 0, 0, 0.3);
+}
+.coder, .coder * {
+    padding: 20px 0;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+}
+@media screen and (max-width:330px) {
+    .card { width: 90%; }
+    
+    .card .body { padding: 5rem 0 2.2rem; }
+    
+    .card .footer { padding: 2.2rem 3rem; }
+}
+
